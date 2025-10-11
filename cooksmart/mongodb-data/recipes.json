@@ -1,0 +1,2423 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Chicken Curry",
+    "description": "Fragrant chicken curry with coconut milk",
+    "image": "classicchickencurry.jpg",
+    "ingredients": [
+      "chicken",
+      "onion",
+      "garlic",
+      "ginger",
+      "tomatoes",
+      "curry powder",
+      "coconut milk"
+    ],
+    "instructions": "Cook chicken with spices and simmer in coconut milk.",
+    "cookingTime": 45,
+    "difficulty": "medium",
+    "rating": 4.8,
+    "likes": 125,
+    "isVegetarian": false,
+    "nutrition": {
+      "calories": 520,
+      "protein_g": 32,
+      "fat_g": 34,
+      "carbs_g": 18
+    }
+  },
+  {
+    "id": 2,
+    "name": "Mediterranean Pasta",
+    "description": "Fresh pasta with tomatoes, olives and feta",
+    "image": "mediterraneanpasta.jpg",
+    "ingredients": [
+      "pasta",
+      "tomatoes",
+      "olives",
+      "feta cheese",
+      "basil",
+      "olive oil",
+      "garlic"
+    ],
+    "instructions": "Boil pasta and toss with sautéed garlic and tomatoes.",
+    "cookingTime": 20,
+    "difficulty": "easy",
+    "rating": 4.6,
+    "likes": 98,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 480,
+      "protein_g": 14,
+      "fat_g": 18,
+      "carbs_g": 62
+    }
+  },
+  {
+    "id": 3,
+    "name": "Beef Stir Fry",
+    "description": "Quick beef stir fry with broccoli and peppers",
+    "image": "beef.jpeg",
+    "ingredients": [
+      "beef",
+      "broccoli",
+      "bell peppers",
+      "onion",
+      "soy sauce",
+      "garlic",
+      "ginger"
+    ],
+    "instructions": "Stir-fry beef then vegetables and finish with sauce.",
+    "cookingTime": 15,
+    "difficulty": "easy",
+    "rating": 4.7,
+    "likes": 87,
+    "isVegetarian": false,
+    "nutrition": {
+      "calories": 430,
+      "protein_g": 28,
+      "fat_g": 20,
+      "carbs_g": 28
+    }
+  },
+  {
+    "id": 4,
+    "name": "Chocolate Lava Cake",
+    "description": "Decadent molten chocolate cake",
+    "image": "lavacake.jpeg",
+    "ingredients": [
+      "dark chocolate",
+      "butter",
+      "eggs",
+      "sugar",
+      "flour",
+      "vanilla"
+    ],
+    "instructions": "Bake batter in ramekins for a gooey center.",
+    "cookingTime": 25,
+    "difficulty": "medium",
+    "rating": 4.9,
+    "likes": 156,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 360,
+      "protein_g": 6,
+      "fat_g": 24,
+      "carbs_g": 30
+    }
+  },
+  {
+    "id": 5,
+    "name": "Pav Bhaji",
+    "description": "Spiced mashed vegetable curry served with buttered pav",
+    "image": "pavbhaji.jpeg",
+    "ingredients": [
+      "potato",
+      "tomato",
+      "cauliflower",
+      "peas",
+      "onion",
+      "butter",
+      "pav bhaji masala",
+      "pav"
+    ],
+    "instructions": "Cook and mash vegetables, sauté with spices and butter, serve with pav.",
+    "cookingTime": 35,
+    "difficulty": "easy",
+    "rating": 4.9,
+    "likes": 450,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 310,
+      "protein_g": 7,
+      "fat_g": 11,
+      "carbs_g": 45
+    }
+  },
+  {
+    "id": 6,
+    "name": "Poha",
+    "description": "Flattened rice dish with onions, peanuts, and curry leaves",
+    "image": "poha.jpeg",
+    "ingredients": [
+      "poha",
+      "onion",
+      "green chili",
+      "curry leaves",
+      "mustard seeds",
+      "peanuts",
+      "lemon"
+    ],
+    "instructions": "Rinse poha, cook with sautéed onions, spices, peanuts, and garnish with lemon.",
+    "cookingTime": 15,
+    "difficulty": "easy",
+    "rating": 4.5,
+    "likes": 270,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 220,
+      "protein_g": 5,
+      "fat_g": 6,
+      "carbs_g": 38
+    }
+  },
+  {
+    "id": 7,
+    "name": "Zunka Bhakri",
+    "description": "Dry gram flour curry served with jowar bhakri",
+    "image": "zunkabhakari.jpeg",
+    "ingredients": [
+      "besan",
+      "onion",
+      "green chili",
+      "garlic",
+      "mustard seeds",
+      "jowar flour"
+    ],
+    "instructions": "Cook gram flour with spices to make zunka, serve hot with jowar bhakri.",
+    "cookingTime": 30,
+    "difficulty": "medium",
+    "rating": 4.4,
+    "likes": 150,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 270,
+      "protein_g": 9,
+      "fat_g": 7,
+      "carbs_g": 45
+    }
+  },
+  {
+    "id": 8,
+    "name": "Solkadhi",
+    "description": "Refreshing coconut milk and kokum drink",
+    "image": "sonkadhi.jpeg",
+    "ingredients": [
+      "kokum",
+      "coconut milk",
+      "green chili",
+      "garlic",
+      "coriander"
+    ],
+    "instructions": "Soak kokum, blend with coconut milk and spices, serve chilled.",
+    "cookingTime": 10,
+    "difficulty": "easy",
+    "rating": 4.3,
+    "likes": 120,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 90,
+      "protein_g": 2,
+      "fat_g": 6,
+      "carbs_g": 8
+    }
+  },
+  {
+    "id": 9,
+    "name": "Modak",
+    "description": "Steamed rice flour dumplings stuffed with jaggery and coconut",
+    "image": "modak.jpg",
+    "ingredients": [
+      "rice flour",
+      "jaggery",
+      "coconut",
+      "cardamom",
+      "ghee"
+    ],
+    "instructions": "Prepare rice flour dough, fill with jaggery-coconut stuffing, steam until soft.",
+    "cookingTime": 45,
+    "difficulty": "hard",
+    "rating": 4.9,
+    "likes": 300,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 150,
+      "protein_g": 3,
+      "fat_g": 5,
+      "carbs_g": 25
+    }
+  },
+  {
+    "id": 10,
+    "name": "Thalipeeth",
+    "description": "Multi-grain savory flatbread served with butter or yogurt",
+    "image": "thalipith.jpeg",
+    "ingredients": [
+      "jowar flour",
+      "wheat flour",
+      "besan",
+      "rice flour",
+      "onion",
+      "spices",
+      "coriander"
+    ],
+    "instructions": "Knead flour mix with onion and spices, flatten by hand, roast on tawa.",
+    "cookingTime": 25,
+    "difficulty": "medium",
+    "rating": 4.7,
+    "likes": 210,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 200,
+      "protein_g": 6,
+      "fat_g": 5,
+      "carbs_g": 35
+    }
+  },
+  {
+    "id": 11,
+    "name": "Puran Poli",
+    "description": "Traditional sweet flatbread stuffed with jaggery and chana dal",
+    "image": "puranpoli.jpg",
+    "ingredients": [
+      "wheat flour",
+      "chana dal",
+      "jaggery",
+      "ghee",
+      "cardamom",
+      "nutmeg"
+    ],
+    "instructions": "Prepare jaggery-chana dal filling, stuff into dough, and roast on tawa with ghee.",
+    "cookingTime": 60,
+    "difficulty": "hard",
+    "rating": 4.8,
+    "likes": 200,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 320,
+      "protein_g": 8,
+      "fat_g": 10,
+      "carbs_g": 55
+    }
+  },
+  {
+    "id": 12,
+    "name": "Misal Pav",
+    "description": "Spicy sprouted curry topped with farsan and served with pav",
+    "image": "misalpav.jpeg",
+    "ingredients": [
+      "sprouted moth beans",
+      "onion",
+      "tomato",
+      "ginger-garlic paste",
+      "farsan",
+      "pav",
+      "spices"
+    ],
+    "instructions": "Cook sprouted curry, top with farsan, onion, coriander, and serve with pav.",
+    "cookingTime": 40,
+    "difficulty": "medium",
+    "rating": 4.7,
+    "likes": 340,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 280,
+      "protein_g": 12,
+      "fat_g": 9,
+      "carbs_g": 42
+    }
+  },
+  {
+    "id": 13,
+    "name": "Vada Pav",
+    "description": "Mumbai-style potato fritter served in pav with chutneys",
+    "image": "vadapav.jpeg",
+    "ingredients": [
+      "potato",
+      "green chili",
+      "ginger",
+      "garlic",
+      "besan",
+      "pav",
+      "chutneys"
+    ],
+    "instructions": "Prepare spicy potato stuffing, coat in besan batter, deep fry, and serve in pav with chutneys.",
+    "cookingTime": 30,
+    "difficulty": "easy",
+    "rating": 4.9,
+    "likes": 500,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 290,
+      "protein_g": 6,
+      "fat_g": 12,
+      "carbs_g": 38
+    }
+  },
+  {
+    "id": 14,
+    "name": "Sabudana Khichdi",
+    "description": "Delicious fasting dish made with sago pearls, peanuts, and potatoes",
+    "image": "sabudanakhichdi.jpeg",
+    "ingredients": [
+      "sabudana",
+      "potato",
+      "peanuts",
+      "green chili",
+      "cumin",
+      "coriander",
+      "ghee"
+    ],
+    "instructions": "Soak sabudana, sauté with potatoes, peanuts, and spices until soft and non-sticky.",
+    "cookingTime": 25,
+    "difficulty": "medium",
+    "rating": 4.6,
+    "likes": 180,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 250,
+      "protein_g": 5,
+      "fat_g": 8,
+      "carbs_g": 40
+    }
+  },
+  {
+    "id": 15,
+    "name": "Batata Bhaji",
+    "description": "Simple dry potato curry with mustard seeds and turmeric",
+    "image": "aalu.jpeg",
+    "ingredients": [
+      "potato",
+      "mustard seeds",
+      "turmeric",
+      "green chili",
+      "oil",
+      "coriander"
+    ],
+    "instructions": "Boil and cube potatoes, temper with spices, sauté and garnish with coriander.",
+    "cookingTime": 20,
+    "difficulty": "easy",
+    "rating": 4.4,
+    "likes": 160,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 180,
+      "protein_g": 3,
+      "fat_g": 6,
+      "carbs_g": 30
+    }
+  },
+  {
+    "id": 16,
+    "name": "Matki Usal",
+    "description": "Sprouted matki beans curry cooked with spices",
+    "image": "matki.jpeg",
+    "ingredients": [
+      "matki",
+      "onion",
+      "tomato",
+      "ginger-garlic paste",
+      "curry leaves",
+      "spices"
+    ],
+    "instructions": "Cook sprouts with onion, tomato, spices until soft and flavorful.",
+    "cookingTime": 35,
+    "difficulty": "medium",
+    "rating": 4.5,
+    "likes": 145,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 230,
+      "protein_g": 11,
+      "fat_g": 7,
+      "carbs_g": 30
+    }
+  },
+  {
+    "id": 17,
+    "name": "Sheera",
+    "description": "Sweet semolina pudding flavored with ghee and cardamom",
+    "image": "sheera.jpeg",
+    "ingredients": [
+      "sooji",
+      "ghee",
+      "sugar",
+      "milk",
+      "cardamom",
+      "cashews",
+      "raisins"
+    ],
+    "instructions": "Roast semolina in ghee, add milk and sugar, cook until soft and aromatic.",
+    "cookingTime": 25,
+    "difficulty": "easy",
+    "rating": 4.6,
+    "likes": 180,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 260,
+      "protein_g": 5,
+      "fat_g": 9,
+      "carbs_g": 40
+    }
+  },
+  {
+    "id": 18,
+    "name": "Alu Wadi",
+    "description": "Colocasia leaves rolled with spiced besan paste and steamed",
+    "image": "aaluwadi.jpeg",
+    "ingredients": [
+      "colocasia leaves",
+      "besan",
+      "jaggery",
+      "tamarind",
+      "spices",
+      "oil"
+    ],
+    "instructions": "Apply besan paste on colocasia leaves, roll, steam, slice, and shallow fry.",
+    "cookingTime": 40,
+    "difficulty": "hard",
+    "rating": 4.5,
+    "likes": 130,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 210,
+      "protein_g": 7,
+      "fat_g": 8,
+      "carbs_g": 32
+    }
+  },
+  {
+    "id": 19,
+    "name": "Shrikhand",
+    "description": "Sweet hung curd dessert flavored with saffron and cardamom",
+    "image": "Shrikhand.jpeg",
+    "ingredients": [
+      "hung curd",
+      "sugar",
+      "saffron",
+      "cardamom",
+      "almonds",
+      "pistachios"
+    ],
+    "instructions": "Whisk hung curd with sugar and flavors until smooth and creamy.",
+    "cookingTime": 20,
+    "difficulty": "easy",
+    "rating": 4.9,
+    "likes": 220,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 240,
+      "protein_g": 8,
+      "fat_g": 10,
+      "carbs_g": 28
+    }
+  },
+  {
+    "id": 20,
+    "name": "Kothimbir Vadi",
+    "description": "Steamed and fried coriander-besan snack",
+    "image": "KothimbirVadi.jpg",
+    "ingredients": [
+      "coriander",
+      "besan",
+      "green chili",
+      "ginger",
+      "sesame seeds",
+      "oil"
+    ],
+    "instructions": "Make coriander-besan batter, steam, slice, and shallow fry until crisp.",
+    "cookingTime": 35,
+    "difficulty": "medium",
+    "rating": 4.7,
+    "likes": 190,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 200,
+      "protein_g": 6,
+      "fat_g": 7,
+      "carbs_g": 30
+    }
+  },
+  {
+    "id": 21,
+    "name": "Pitla",
+    "description": "Spicy gram flour curry served with bhakri",
+    "image": "pitla.jpeg",
+    "ingredients": [
+      "besan",
+      "green chili",
+      "onion",
+      "curry leaves",
+      "mustard seeds",
+      "oil"
+    ],
+    "instructions": "Mix besan with water, cook with spices until thick and flavorful.",
+    "cookingTime": 25,
+    "difficulty": "easy",
+    "rating": 4.6,
+    "likes": 150,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 210,
+      "protein_g": 7,
+      "fat_g": 6,
+      "carbs_g": 32
+    }
+  },
+  {
+    "id": 22,
+    "name": "Amboli",
+    "description": "Soft rice flour pancakes served with chutney",
+    "image": "Amboli.jpeg",
+    "ingredients": [
+      "rice flour",
+      "urad dal",
+      "fenugreek seeds",
+      "salt",
+      "oil"
+    ],
+    "instructions": "Ferment rice flour batter, spread on tawa, cook until soft and spongy.",
+    "cookingTime": 20,
+    "difficulty": "medium",
+    "rating": 4.3,
+    "likes": 120,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 180,
+      "protein_g": 4,
+      "fat_g": 4,
+      "carbs_g": 34
+    }
+  },
+  {
+    "id": 23,
+    "name": "Alu Paratha",
+    "description": "Stuffed wheat flatbread with spiced potato filling",
+    "image": "AluParatha.jpeg",
+    "ingredients": [
+      "wheat flour",
+      "potato",
+      "onion",
+      "green chili",
+      "coriander",
+      "ghee"
+    ],
+    "instructions": "Stuff potato mixture in dough, roll and roast with ghee.",
+    "cookingTime": 35,
+    "difficulty": "medium",
+    "rating": 4.8,
+    "likes": 300,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 280,
+      "protein_g": 6,
+      "fat_g": 9,
+      "carbs_g": 45
+    }
+  },
+  {
+    "id": 24,
+    "name": "Tandalachi Bhakri",
+    "description": "Traditional rice flour flatbread",
+    "image": "TandalachiBhakri.jpeg",
+    "ingredients": [
+      "rice flour",
+      "salt",
+      "water"
+    ],
+    "instructions": "Knead rice flour into soft dough, pat into flatbread, roast on tawa.",
+    "cookingTime": 15,
+    "difficulty": "easy",
+    "rating": 4.2,
+    "likes": 100,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 150,
+      "protein_g": 3,
+      "fat_g": 1,
+      "carbs_g": 34
+    }
+  },
+  {
+    "id": 25,
+    "name": "Gul Poli",
+    "description": "Sweet flatbread stuffed with jaggery and sesame seeds",
+    "image": "GulPoli.jpeg",
+    "ingredients": [
+      "wheat flour",
+      "jaggery",
+      "sesame seeds",
+      "cardamom",
+      "ghee"
+    ],
+    "instructions": "Prepare stuffing with jaggery-sesame, roll into dough, roast with ghee.",
+    "cookingTime": 40,
+    "difficulty": "hard",
+    "rating": 4.6,
+    "likes": 130,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 300,
+      "protein_g": 6,
+      "fat_g": 10,
+      "carbs_g": 50
+    }
+  },
+  {
+    "id": 26,
+    "name": "Amti",
+    "description": "Tangy Maharashtrian dal with goda masala",
+    "image": "Amti.jpg",
+    "ingredients": [
+      "toor dal",
+      "tamarind",
+      "jaggery",
+      "goda masala",
+      "mustard seeds",
+      "curry leaves"
+    ],
+    "instructions": "Cook dal, add tamarind-jaggery, and season with goda masala.",
+    "cookingTime": 35,
+    "difficulty": "medium",
+    "rating": 4.5,
+    "likes": 140,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 180,
+      "protein_g": 8,
+      "fat_g": 4,
+      "carbs_g": 28
+    }
+  },
+  {
+    "id": 27,
+    "name": "Bhindi Fry",
+    "description": "Crispy fried okra with spices",
+    "image": "BhindiFry.jpeg",
+    "ingredients": [
+      "okra",
+      "onion",
+      "chili powder",
+      "turmeric",
+      "oil",
+      "salt"
+    ],
+    "instructions": "Slice okra, fry with onions and spices until crisp.",
+    "cookingTime": 25,
+    "difficulty": "easy",
+    "rating": 4.4,
+    "likes": 170,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 160,
+      "protein_g": 4,
+      "fat_g": 6,
+      "carbs_g": 24
+    }
+  },
+  {
+    "id": 28,
+    "name": "Sabudana Vada",
+    "description": "Crispy deep-fried patties of sago, potato, and peanuts",
+    "image": "SabudanaVada.jpeg",
+    "ingredients": [
+      "sabudana",
+      "potato",
+      "peanuts",
+      "green chili",
+      "coriander",
+      "oil"
+    ],
+    "instructions": "Mix soaked sabudana with potato and peanuts, shape into vadas, deep fry.",
+    "cookingTime": 30,
+    "difficulty": "medium",
+    "rating": 4.7,
+    "likes": 220,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 280,
+      "protein_g": 5,
+      "fat_g": 12,
+      "carbs_g": 38
+    }
+  },
+  {
+    "id": 29,
+    "name": "Ukadiche Modak",
+    "description": "Steamed modak with jaggery-coconut stuffing",
+    "image": "UkadicheModak.jpeg",
+    "ingredients": [
+      "rice flour",
+      "jaggery",
+      "coconut",
+      "cardamom",
+      "ghee"
+    ],
+    "instructions": "Prepare stuffing, make rice flour dough, shape modaks, steam until cooked.",
+    "cookingTime": 45,
+    "difficulty": "hard",
+    "rating": 4.9,
+    "likes": 310,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 160,
+      "protein_g": 3,
+      "fat_g": 5,
+      "carbs_g": 28
+    }
+  },
+  {
+    "id": 30,
+    "name": "Bhakarwadi",
+    "description": "Crispy fried rolls stuffed with spicy besan filling",
+    "image": "Bhakarwadi.jpeg",
+    "ingredients": [
+      "maida",
+      "besan",
+      "sesame seeds",
+      "poppy seeds",
+      "spices",
+      "oil"
+    ],
+    "instructions": "Roll dough with spiced filling, slice, and deep fry until golden.",
+    "cookingTime": 50,
+    "difficulty": "hard",
+    "rating": 4.6,
+    "likes": 200,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 250,
+      "protein_g": 6,
+      "fat_g": 11,
+      "carbs_g": 34
+    }
+  },
+  {
+    "id": 31,
+    "name": "Masale Bhaat",
+    "description": "Spiced rice with vegetables and goda masala",
+    "image": "MasaleBhaat.jpeg",
+    "ingredients": [
+      "rice",
+      "brinjal",
+      "peas",
+      "goda masala",
+      "coconut",
+      "ghee"
+    ],
+    "instructions": "Cook rice with vegetables, goda masala, and garnish with coconut.",
+    "cookingTime": 35,
+    "difficulty": "medium",
+    "rating": 4.5,
+    "likes": 180,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 230,
+      "protein_g": 5,
+      "fat_g": 7,
+      "carbs_g": 38
+    }
+  },
+  {
+    "id": 32,
+    "name": "Chakli",
+    "description": "Spiral-shaped crunchy snack made from rice flour and besan",
+    "image": "Chakli.jpeg",
+    "ingredients": [
+      "rice flour",
+      "besan",
+      "butter",
+      "cumin",
+      "sesame seeds",
+      "oil"
+    ],
+    "instructions": "Knead dough, press into spirals, and deep fry until crisp.",
+    "cookingTime": 45,
+    "difficulty": "medium",
+    "rating": 4.8,
+    "likes": 260,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 220,
+      "protein_g": 4,
+      "fat_g": 10,
+      "carbs_g": 30
+    }
+  },
+  {
+    "id": 33,
+    "name": "Batata Vangi",
+    "description": "Brinjal and potato curry with coconut masala",
+    "image": "BatataVangi.jpeg",
+    "ingredients": [
+      "brinjal",
+      "potato",
+      "onion",
+      "coconut",
+      "spices",
+      "oil"
+    ],
+    "instructions": "Cook brinjal and potato with coconut-based masala until tender.",
+    "cookingTime": 40,
+    "difficulty": "medium",
+    "rating": 4.4,
+    "likes": 150,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 210,
+      "protein_g": 5,
+      "fat_g": 9,
+      "carbs_g": 30
+    }
+  },
+  {
+    "id": 34,
+    "name": "Alu Pohe Cutlet",
+    "description": "Crispy cutlets made from flattened rice and potatoes",
+    "image": "AluPoheCutlet.jpeg",
+    "ingredients": [
+      "poha",
+      "potato",
+      "green chili",
+      "onion",
+      "coriander",
+      "oil"
+    ],
+    "instructions": "Mix poha with potatoes and spices, shape cutlets, shallow fry until golden.",
+    "cookingTime": 30,
+    "difficulty": "easy",
+    "rating": 4.6,
+    "likes": 170,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 190,
+      "protein_g": 4,
+      "fat_g": 7,
+      "carbs_g": 30
+    }
+  },
+  {
+    "id": 35,
+    "name": "Basundi",
+    "description": "Sweet thickened milk flavored with cardamom and saffron",
+    "image": "Basundi.jpeg",
+    "ingredients": [
+      "milk",
+      "sugar",
+      "saffron",
+      "cardamom",
+      "almonds",
+      "pistachios"
+    ],
+    "instructions": "Boil milk until thick, add sugar and flavors, garnish with dry fruits.",
+    "cookingTime": 60,
+    "difficulty": "medium",
+    "rating": 4.7,
+    "likes": 190,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 280,
+      "protein_g": 9,
+      "fat_g": 12,
+      "carbs_g": 32
+    }
+  },
+  {
+    "id": 36,
+    "name": "Karanji",
+    "description": "Deep-fried dumplings stuffed with sweet coconut mixture",
+    "image": "Karanji.jpeg",
+    "ingredients": [
+      "maida",
+      "coconut",
+      "jaggery",
+      "poppy seeds",
+      "cardamom",
+      "ghee"
+    ],
+    "instructions": "Prepare coconut-jaggery stuffing, fill in dough, deep fry until golden.",
+    "cookingTime": 45,
+    "difficulty": "medium",
+    "rating": 4.8,
+    "likes": 220,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 260,
+      "protein_g": 5,
+      "fat_g": 11,
+      "carbs_g": 36
+    }
+  },
+  {
+    "id": 37,
+    "name": "Anarsa",
+    "description": "Sweet rice flour and jaggery fritters with poppy seeds",
+    "image": "Anarsa.jpeg",
+    "ingredients": [
+      "rice flour",
+      "jaggery",
+      "poppy seeds",
+      "ghee"
+    ],
+    "instructions": "Mix rice flour with jaggery, shape into discs, coat with poppy seeds, and fry.",
+    "cookingTime": 50,
+    "difficulty": "hard",
+    "rating": 4.6,
+    "likes": 150,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 230,
+      "protein_g": 4,
+      "fat_g": 8,
+      "carbs_g": 38
+    }
+  },
+  {
+    "id": 38,
+    "name": "Laddu",
+    "description": "Round sweet balls made from flour, sugar, and ghee",
+    "image": "Laddu.jpeg",
+    "ingredients": [
+      "besan",
+      "ghee",
+      "sugar",
+      "cardamom",
+      "cashews",
+      "raisins"
+    ],
+    "instructions": "Roast besan in ghee, mix with sugar and nuts, shape into laddus.",
+    "cookingTime": 40,
+    "difficulty": "medium",
+    "rating": 4.9,
+    "likes": 300,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 200,
+      "protein_g": 4,
+      "fat_g": 9,
+      "carbs_g": 28
+    }
+  },
+  {
+    "id": 39,
+    "name": "Kheer",
+    "description": "Traditional rice pudding cooked in milk and sugar",
+    "image": "Kheer.jpeg",
+    "ingredients": [
+      "rice",
+      "milk",
+      "sugar",
+      "cardamom",
+      "almonds",
+      "raisins"
+    ],
+    "instructions": "Cook rice in milk, add sugar, cardamom, and garnish with dry fruits.",
+    "cookingTime": 45,
+    "difficulty": "easy",
+    "rating": 4.8,
+    "likes": 250,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 210,
+      "protein_g": 6,
+      "fat_g": 7,
+      "carbs_g": 32
+    }
+  },
+  {
+    "id": 40,
+    "name": "Gulab Jamun",
+    "description": "Soft fried dumplings soaked in sugar syrup",
+    "image": "jamun.jpeg",
+    "ingredients": [
+      "khoya",
+      "maida",
+      "sugar",
+      "cardamom",
+      "rose water",
+      "ghee"
+    ],
+    "instructions": "Fry khoya balls until golden and soak in sugar syrup.",
+    "cookingTime": 35,
+    "difficulty": "medium",
+    "rating": 5,
+    "likes": 400,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 260,
+      "protein_g": 5,
+      "fat_g": 10,
+      "carbs_g": 38
+    }
+  },
+  {
+    "id": 41,
+    "name": "Jalebi",
+    "description": "Crispy fried spirals soaked in sugar syrup",
+    "image": "Jalebi.jpeg",
+    "ingredients": [
+      "maida",
+      "yogurt",
+      "sugar",
+      "saffron",
+      "ghee"
+    ],
+    "instructions": "Ferment batter, pipe spirals into hot oil, fry and dip in sugar syrup.",
+    "cookingTime": 50,
+    "difficulty": "hard",
+    "rating": 4.7,
+    "likes": 280,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 240,
+      "protein_g": 3,
+      "fat_g": 9,
+      "carbs_g": 36
+    }
+  },
+  {
+    "id": 42,
+    "name": "Sandesh",
+    "description": "Bengali-style paneer sweet flavored with saffron and cardamom",
+    "image": "sandesh.jpeg",
+    "ingredients": [
+      "paneer",
+      "sugar",
+      "saffron",
+      "cardamom",
+      "pistachios"
+    ],
+    "instructions": "Knead paneer with sugar, cook lightly, shape into small pieces, garnish.",
+    "cookingTime": 25,
+    "difficulty": "easy",
+    "rating": 4.6,
+    "likes": 170,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 180,
+      "protein_g": 7,
+      "fat_g": 6,
+      "carbs_g": 25
+    }
+  },
+  {
+    "id": 43,
+    "name": "Paneer Butter Masala",
+    "description": "Rich and creamy paneer curry in tomato-based gravy",
+    "image": "paneerbutter.jpeg",
+    "ingredients": [
+      "paneer",
+      "tomato",
+      "butter",
+      "cream",
+      "onion",
+      "ginger-garlic paste",
+      "kasuri methi",
+      "spices"
+    ],
+    "instructions": "Cook tomato gravy with spices, add paneer cubes, finish with butter and cream.",
+    "cookingTime": 30,
+    "difficulty": "easy",
+    "rating": 4.8,
+    "likes": 380,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 340,
+      "protein_g": 15,
+      "fat_g": 24,
+      "carbs_g": 18
+    }
+  },
+  {
+    "id": 44,
+    "name": "Chole Bhature",
+    "description": "Spicy chickpea curry served with fluffy deep-fried bread",
+    "image": "cholebhature.jpg",
+    "ingredients": [
+      "chickpeas",
+      "onion",
+      "tomato",
+      "ginger-garlic paste",
+      "maida",
+      "yogurt",
+      "spices"
+    ],
+    "instructions": "Cook chickpeas with spices, prepare bhature dough, fry and serve hot.",
+    "cookingTime": 50,
+    "difficulty": "medium",
+    "rating": 4.9,
+    "likes": 520,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 420,
+      "protein_g": 14,
+      "fat_g": 16,
+      "carbs_g": 58
+    }
+  },
+  {
+    "id": 45,
+    "name": "Biryani",
+    "description": "Aromatic rice dish layered with spiced meat or vegetables",
+    "image": "biryani.jpg",
+    "ingredients": [
+      "basmati rice",
+      "chicken",
+      "onion",
+      "yogurt",
+      "saffron",
+      "mint",
+      "biryani masala"
+    ],
+    "instructions": "Layer marinated meat with partially cooked rice, seal and cook on low heat.",
+    "cookingTime": 60,
+    "difficulty": "hard",
+    "rating": 5,
+    "likes": 680,
+    "isVegetarian": false,
+    "nutrition": {
+      "calories": 480,
+      "protein_g": 26,
+      "fat_g": 18,
+      "carbs_g": 52
+    }
+  },
+  {
+    "id": 46,
+    "name": "Samosa",
+    "description": "Crispy fried triangular pastry with spiced potato filling",
+    "image": "samosa.jpg",
+    "ingredients": [
+      "maida",
+      "potato",
+      "peas",
+      "cumin",
+      "coriander",
+      "garam masala",
+      "oil"
+    ],
+    "instructions": "Prepare dough, make spiced filling, fold into triangles and deep fry.",
+    "cookingTime": 45,
+    "difficulty": "medium",
+    "rating": 4.7,
+    "likes": 450,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 262,
+      "protein_g": 5,
+      "fat_g": 14,
+      "carbs_g": 32
+    }
+  },
+  {
+    "id": 47,
+    "name": "Dosa",
+    "description": "Crispy South Indian crepe made from fermented rice and lentil batter",
+    "image": "dosa.jpg",
+    "ingredients": [
+      "rice",
+      "urad dal",
+      "fenugreek seeds",
+      "salt",
+      "oil"
+    ],
+    "instructions": "Ferment rice-dal batter, spread thin on hot griddle, cook until crispy.",
+    "cookingTime": 20,
+    "difficulty": "medium",
+    "rating": 4.6,
+    "likes": 320,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 168,
+      "protein_g": 5,
+      "fat_g": 3,
+      "carbs_g": 30
+    }
+  },
+  {
+    "id": 48,
+    "name": "Idli",
+    "description": "Soft steamed rice cakes served with chutney and sambar",
+    "image": "idli.jpg",
+    "ingredients": [
+      "rice",
+      "urad dal",
+      "fenugreek seeds",
+      "salt"
+    ],
+    "instructions": "Ferment rice-dal batter, pour into idli molds, steam until fluffy.",
+    "cookingTime": 25,
+    "difficulty": "easy",
+    "rating": 4.5,
+    "likes": 280,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 156,
+      "protein_g": 6,
+      "fat_g": 1,
+      "carbs_g": 32
+    }
+  },
+  {
+    "id": 49,
+    "name": "Palak Paneer",
+    "description": "Cottage cheese cubes in creamy spinach gravy",
+    "image": "palakpaneer.jpg",
+    "ingredients": [
+      "spinach",
+      "paneer",
+      "onion",
+      "tomato",
+      "cream",
+      "ginger-garlic paste",
+      "spices"
+    ],
+    "instructions": "Blanch spinach, blend into paste, cook with paneer and spices.",
+    "cookingTime": 35,
+    "difficulty": "easy",
+    "rating": 4.7,
+    "likes": 340,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 290,
+      "protein_g": 16,
+      "fat_g": 20,
+      "carbs_g": 14
+    }
+  },
+  {
+    "id": 50,
+    "name": "Butter Chicken",
+    "description": "Tandoori chicken pieces in rich tomato and butter gravy",
+    "image": "butterchicken.jpg",
+    "ingredients": [
+      "chicken",
+      "tomato",
+      "butter",
+      "cream",
+      "kasuri methi",
+      "garam masala",
+      "yogurt"
+    ],
+    "instructions": "Marinate and grill chicken, cook in tomato-butter gravy.",
+    "cookingTime": 50,
+    "difficulty": "medium",
+    "rating": 5,
+    "likes": 720,
+    "isVegetarian": false,
+    "nutrition": {
+      "calories": 490,
+      "protein_g": 32,
+      "fat_g": 32,
+      "carbs_g": 16
+    }
+  },
+  {
+    "id": 51,
+    "name": "Rajma Chawal",
+    "description": "Red kidney beans curry served with steamed rice",
+    "image": "rajma.jpg",
+    "ingredients": [
+      "rajma",
+      "onion",
+      "tomato",
+      "ginger-garlic paste",
+      "rice",
+      "spices"
+    ],
+    "instructions": "Pressure cook rajma, prepare masala gravy, serve with rice.",
+    "cookingTime": 45,
+    "difficulty": "easy",
+    "rating": 4.6,
+    "likes": 290,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 350,
+      "protein_g": 14,
+      "fat_g": 8,
+      "carbs_g": 58
+    }
+  },
+  {
+    "id": 52,
+    "name": "Dal Tadka",
+    "description": "Yellow lentils tempered with cumin and ghee",
+    "image": "daltadka.jpg",
+    "ingredients": [
+      "toor dal",
+      "tomato",
+      "onion",
+      "cumin",
+      "garlic",
+      "ghee",
+      "spices"
+    ],
+    "instructions": "Cook dal, temper with cumin and garlic in ghee, mix well.",
+    "cookingTime": 30,
+    "difficulty": "easy",
+    "rating": 4.5,
+    "likes": 260,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 210,
+      "protein_g": 11,
+      "fat_g": 6,
+      "carbs_g": 30
+    }
+  },
+  {
+    "id": 53,
+    "name": "Aloo Gobi",
+    "description": "Dry curry of potatoes and cauliflower with spices",
+    "image": "aloogobi.jpg",
+    "ingredients": [
+      "potato",
+      "cauliflower",
+      "onion",
+      "tomato",
+      "turmeric",
+      "cumin",
+      "coriander"
+    ],
+    "instructions": "Sauté vegetables with spices until tender and golden.",
+    "cookingTime": 25,
+    "difficulty": "easy",
+    "rating": 4.4,
+    "likes": 240,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 180,
+      "protein_g": 5,
+      "fat_g": 7,
+      "carbs_g": 28
+    }
+  },
+  {
+    "id": 54,
+    "name": "Tandoori Chicken",
+    "description": "Smoky grilled chicken marinated in yogurt and spices",
+    "image": "tandoorichicken.jpg",
+    "ingredients": [
+      "chicken",
+      "yogurt",
+      "lemon juice",
+      "ginger-garlic paste",
+      "tandoori masala",
+      "kasuri methi"
+    ],
+    "instructions": "Marinate chicken overnight, grill until charred and smoky.",
+    "cookingTime": 40,
+    "difficulty": "medium",
+    "rating": 4.8,
+    "likes": 410,
+    "isVegetarian": false,
+    "nutrition": {
+      "calories": 380,
+      "protein_g": 38,
+      "fat_g": 18,
+      "carbs_g": 12
+    }
+  },
+  {
+    "id": 55,
+    "name": "Naan",
+    "description": "Soft leavened flatbread cooked in tandoor",
+    "image": "naan.jpg",
+    "ingredients": [
+      "maida",
+      "yogurt",
+      "yeast",
+      "sugar",
+      "milk",
+      "butter"
+    ],
+    "instructions": "Knead dough, let rise, roll and cook in hot oven or tandoor.",
+    "cookingTime": 35,
+    "difficulty": "medium",
+    "rating": 4.6,
+    "likes": 320,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 260,
+      "protein_g": 7,
+      "fat_g": 6,
+      "carbs_g": 46
+    }
+  },
+  {
+    "id": 56,
+    "name": "Pani Puri",
+    "description": "Crispy hollow puris filled with spicy tangy water",
+    "image": "panipuri.jpg",
+    "ingredients": [
+      "semolina",
+      "tamarind",
+      "mint",
+      "chickpeas",
+      "potato",
+      "chaat masala",
+      "green chili"
+    ],
+    "instructions": "Fry puris, prepare pani and filling, assemble and serve immediately.",
+    "cookingTime": 40,
+    "difficulty": "hard",
+    "rating": 4.9,
+    "likes": 560,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 220,
+      "protein_g": 6,
+      "fat_g": 8,
+      "carbs_g": 34
+    }
+  },
+  {
+    "id": 57,
+    "name": "Pakora",
+    "description": "Crispy fried fritters made with gram flour batter",
+    "image": "pakora.jpg",
+    "ingredients": [
+      "besan",
+      "onion",
+      "potato",
+      "spinach",
+      "green chili",
+      "spices",
+      "oil"
+    ],
+    "instructions": "Mix vegetables in besan batter, deep fry until golden and crispy.",
+    "cookingTime": 25,
+    "difficulty": "easy",
+    "rating": 4.5,
+    "likes": 280,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 240,
+      "protein_g": 7,
+      "fat_g": 12,
+      "carbs_g": 28
+    }
+  },
+  {
+    "id": 58,
+    "name": "Dhokla",
+    "description": "Steamed savory cake from fermented rice and chickpea batter",
+    "image": "dhokla.jpg",
+    "ingredients": [
+      "besan",
+      "rice flour",
+      "yogurt",
+      "eno",
+      "mustard seeds",
+      "curry leaves",
+      "green chili"
+    ],
+    "instructions": "Prepare batter, add eno, steam, and temper with mustard seeds.",
+    "cookingTime": 30,
+    "difficulty": "medium",
+    "rating": 4.6,
+    "likes": 310,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 195,
+      "protein_g": 8,
+      "fat_g": 4,
+      "carbs_g": 32
+    }
+  },
+  {
+    "id": 59,
+    "name": "Masala Chai",
+    "description": "Spiced Indian tea with milk and aromatic spices",
+    "image": "masalachai.jpg",
+    "ingredients": [
+      "tea leaves",
+      "milk",
+      "ginger",
+      "cardamom",
+      "cinnamon",
+      "cloves",
+      "sugar"
+    ],
+    "instructions": "Boil spices with water, add tea and milk, simmer and strain.",
+    "cookingTime": 10,
+    "difficulty": "easy",
+    "rating": 4.7,
+    "likes": 420,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 85,
+      "protein_g": 3,
+      "fat_g": 3,
+      "carbs_g": 12
+    }
+  },
+  {
+    "id": 60,
+    "name": "Rasgulla",
+    "description": "Soft spongy cottage cheese balls in sugar syrup",
+    "image": "rasgulla.jpg",
+    "ingredients": [
+      "paneer",
+      "sugar",
+      "cardamom",
+      "rose water"
+    ],
+    "instructions": "Knead paneer into balls, cook in sugar syrup until spongy.",
+    "cookingTime": 35,
+    "difficulty": "medium",
+    "rating": 4.8,
+    "likes": 380,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 186,
+      "protein_g": 4,
+      "fat_g": 1,
+      "carbs_g": 42
+    }
+  },
+  {
+    "id": 61,
+    "name": "Ras Malai",
+    "description": "Soft paneer discs in sweetened thickened milk",
+    "image": "rasmalai.jpg",
+    "ingredients": [
+      "paneer",
+      "milk",
+      "sugar",
+      "saffron",
+      "cardamom",
+      "pistachios"
+    ],
+    "instructions": "Flatten paneer balls, soak in rabri, chill and garnish.",
+    "cookingTime": 50,
+    "difficulty": "hard",
+    "rating": 4.9,
+    "likes": 460,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 270,
+      "protein_g": 8,
+      "fat_g": 10,
+      "carbs_g": 38
+    }
+  },
+  {
+    "id": 62,
+    "name": "Pav Bhaji Masala",
+    "description": "Spicy mixed vegetable curry served with buttered pav",
+    "image": "pavbhajimasala.jpg",
+    "ingredients": [
+      "mixed vegetables",
+      "tomato",
+      "onion",
+      "butter",
+      "pav bhaji masala",
+      "pav"
+    ],
+    "instructions": "Mash vegetables, cook with spices and butter, serve with pav.",
+    "cookingTime": 30,
+    "difficulty": "easy",
+    "rating": 4.7,
+    "likes": 390,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 310,
+      "protein_g": 8,
+      "fat_g": 12,
+      "carbs_g": 44
+    }
+  },
+  {
+    "id": 63,
+    "name": "Chicken Tikka",
+    "description": "Marinated grilled chicken pieces with aromatic spices",
+    "image": "chickentikka.jpg",
+    "ingredients": [
+      "chicken",
+      "yogurt",
+      "lemon juice",
+      "ginger-garlic paste",
+      "tikka masala",
+      "oil"
+    ],
+    "instructions": "Marinate chicken, skewer and grill until charred.",
+    "cookingTime": 35,
+    "difficulty": "medium",
+    "rating": 4.8,
+    "likes": 440,
+    "isVegetarian": false,
+    "nutrition": {
+      "calories": 320,
+      "protein_g": 36,
+      "fat_g": 16,
+      "carbs_g": 8
+    }
+  },
+  {
+    "id": 64,
+    "name": "Upma",
+    "description": "Savory South Indian breakfast made with semolina",
+    "image": "upma.jpg",
+    "ingredients": [
+      "semolina",
+      "onion",
+      "green chili",
+      "curry leaves",
+      "mustard seeds",
+      "peanuts",
+      "lemon"
+    ],
+    "instructions": "Roast semolina, temper with spices, cook with water until soft.",
+    "cookingTime": 20,
+    "difficulty": "easy",
+    "rating": 4.3,
+    "likes": 220,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 190,
+      "protein_g": 5,
+      "fat_g": 6,
+      "carbs_g": 30
+    }
+  },
+  {
+    "id": 65,
+    "name": "Medu Vada",
+    "description": "Crispy South Indian lentil fritters",
+    "image": "meduvada.jpg",
+    "ingredients": [
+      "urad dal",
+      "onion",
+      "green chili",
+      "curry leaves",
+      "ginger",
+      "black pepper",
+      "oil"
+    ],
+    "instructions": "Grind soaked dal, shape into donuts, deep fry until golden.",
+    "cookingTime": 30,
+    "difficulty": "medium",
+    "rating": 4.6,
+    "likes": 300,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 235,
+      "protein_g": 9,
+      "fat_g": 11,
+      "carbs_g": 26
+    }
+  },
+  {
+    "id": 66,
+    "name": "Uttapam",
+    "description": "Thick South Indian pancake topped with vegetables",
+    "image": "uttapam.jpg",
+    "ingredients": [
+      "rice",
+      "urad dal",
+      "onion",
+      "tomato",
+      "capsicum",
+      "coriander",
+      "oil"
+    ],
+    "instructions": "Pour thick batter on griddle, top with vegetables, cook until crispy.",
+    "cookingTime": 25,
+    "difficulty": "easy",
+    "rating": 4.5,
+    "likes": 270,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 195,
+      "protein_g": 6,
+      "fat_g": 4,
+      "carbs_g": 34
+    }
+  },
+  {
+    "id": 67,
+    "name": "Chicken Korma",
+    "description": "Mild creamy chicken curry with cashew and coconut",
+    "image": "chickenkorma.jpg",
+    "ingredients": [
+      "chicken",
+      "yogurt",
+      "cashews",
+      "coconut",
+      "onion",
+      "cream",
+      "spices"
+    ],
+    "instructions": "Cook chicken in cashew-coconut paste with aromatic spices.",
+    "cookingTime": 45,
+    "difficulty": "medium",
+    "rating": 4.7,
+    "likes": 360,
+    "isVegetarian": false,
+    "nutrition": {
+      "calories": 420,
+      "protein_g": 30,
+      "fat_g": 28,
+      "carbs_g": 16
+    }
+  },
+  {
+    "id": 68,
+    "name": "Kadhi Pakora",
+    "description": "Yogurt-based curry with gram flour fritters",
+    "image": "kadhipakora.jpg",
+    "ingredients": [
+      "yogurt",
+      "besan",
+      "onion",
+      "curry leaves",
+      "turmeric",
+      "cumin",
+      "spices"
+    ],
+    "instructions": "Prepare pakoras, cook in spiced yogurt gravy.",
+    "cookingTime": 35,
+    "difficulty": "medium",
+    "rating": 4.5,
+    "likes": 280,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 240,
+      "protein_g": 10,
+      "fat_g": 12,
+      "carbs_g": 24
+    }
+  },
+  {
+    "id": 69,
+    "name": "Bhel Puri",
+    "description": "Tangy puffed rice snack with chutneys and vegetables",
+    "image": "bhelpuri.jpg",
+    "ingredients": [
+      "puffed rice",
+      "sev",
+      "onion",
+      "tomato",
+      "tamarind chutney",
+      "green chutney",
+      "potato"
+    ],
+    "instructions": "Mix all ingredients with chutneys, serve immediately.",
+    "cookingTime": 15,
+    "difficulty": "easy",
+    "rating": 4.6,
+    "likes": 340,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 180,
+      "protein_g": 4,
+      "fat_g": 6,
+      "carbs_g": 28
+    }
+  },
+  {
+    "id": 70,
+    "name": "Aloo Tikki",
+    "description": "Crispy potato patties served with chutneys",
+    "image": "alootikki.jpg",
+    "ingredients": [
+      "potato",
+      "peas",
+      "bread crumbs",
+      "cornflour",
+      "chaat masala",
+      "oil"
+    ],
+    "instructions": "Mash potatoes with spices, shape patties, shallow fry until golden.",
+    "cookingTime": 30,
+    "difficulty": "easy",
+    "rating": 4.6,
+    "likes": 310,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 210,
+      "protein_g": 5,
+      "fat_g": 8,
+      "carbs_g": 32
+    }
+  },
+  {
+    "id": 71,
+    "name": "Lassi",
+    "description": "Refreshing yogurt-based drink, sweet or salty",
+    "image": "lassi.jpg",
+    "ingredients": [
+      "yogurt",
+      "sugar",
+      "cardamom",
+      "ice",
+      "rose water"
+    ],
+    "instructions": "Blend yogurt with sugar and cardamom, serve chilled.",
+    "cookingTime": 5,
+    "difficulty": "easy",
+    "rating": 4.7,
+    "likes": 380,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 150,
+      "protein_g": 6,
+      "fat_g": 3,
+      "carbs_g": 26
+    }
+  },
+  {
+    "id": 72,
+    "name": "Paneer Tikka",
+    "description": "Grilled cottage cheese cubes marinated in spices",
+    "image": "paneertikka.jpg",
+    "ingredients": [
+      "paneer",
+      "yogurt",
+      "bell peppers",
+      "onion",
+      "tikka masala",
+      "lemon juice"
+    ],
+    "instructions": "Marinate paneer and vegetables, skewer and grill until charred.",
+    "cookingTime": 30,
+    "difficulty": "medium",
+    "rating": 4.7,
+    "likes": 400,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 280,
+      "protein_g": 18,
+      "fat_g": 18,
+      "carbs_g": 12
+    }
+  },
+  {
+    "id": 73,
+    "name": "Rasam",
+    "description": "Tangy South Indian soup with tamarind and spices",
+    "image": "rasam.jpg",
+    "ingredients": [
+      "tamarind",
+      "tomato",
+      "toor dal",
+      "rasam powder",
+      "curry leaves",
+      "garlic",
+      "coriander"
+    ],
+    "instructions": "Cook dal, prepare tamarind extract, combine with spices and boil.",
+    "cookingTime": 25,
+    "difficulty": "easy",
+    "rating": 4.4,
+    "likes": 250,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 90,
+      "protein_g": 4,
+      "fat_g": 2,
+      "carbs_g": 16
+    }
+  },
+  {
+    "id": 74,
+    "name": "Baingan Bharta",
+    "description": "Smoky mashed eggplant curry with spices",
+    "image": "bainganbharta.jpg",
+    "ingredients": [
+      "eggplant",
+      "onion",
+      "tomato",
+      "ginger-garlic paste",
+      "green chili",
+      "coriander",
+      "spices"
+    ],
+    "instructions": "Roast eggplant, mash and cook with onion-tomato masala.",
+    "cookingTime": 35,
+    "difficulty": "medium",
+    "rating": 4.5,
+    "likes": 270,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 150,
+      "protein_g": 4,
+      "fat_g": 8,
+      "carbs_g": 18
+    }
+  },
+  {
+    "id": 75,
+    "name": "Malai Kofta",
+    "description": "Deep-fried paneer and potato dumplings in rich gravy",
+    "image": "malaikofta.jpeg",
+    "ingredients": [
+      "paneer",
+      "potato",
+      "cashews",
+      "cream",
+      "tomato",
+      "onion",
+      "spices"
+    ],
+    "instructions": "Make koftas, fry and serve in creamy tomato gravy.",
+    "cookingTime": 45,
+    "difficulty": "hard",
+    "rating": 4.8,
+    "likes": 420,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 380,
+      "protein_g": 12,
+      "fat_g": 26,
+      "carbs_g": 28
+    }
+  },
+  {
+    "id": 76,
+    "name": "Pongal",
+    "description": "South Indian rice and lentil porridge with pepper and cumin",
+    "image": "pongal.jpg",
+    "ingredients": [
+      "rice",
+      "moong dal",
+      "black pepper",
+      "cumin",
+      "ginger",
+      "curry leaves",
+      "ghee"
+    ],
+    "instructions": "Cook rice and dal together, temper with spices and ghee.",
+    "cookingTime": 30,
+    "difficulty": "easy",
+    "rating": 4.4,
+    "likes": 240,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 220,
+      "protein_g": 8,
+      "fat_g": 6,
+      "carbs_g": 36
+    }
+  },
+  {
+    "id": 77,
+    "name": "Chicken Lollipop",
+    "description": "Crispy fried chicken wings shaped like lollipops",
+    "image": "chickenlollipop.jpg",
+    "ingredients": [
+      "chicken wings",
+      "ginger-garlic paste",
+      "soy sauce",
+      "chili sauce",
+      "cornflour",
+      "egg",
+      "spices"
+    ],
+    "instructions": "Marinate wings, coat with cornflour, deep fry until crispy.",
+    "cookingTime": 40,
+    "difficulty": "medium",
+    "rating": 4.8,
+    "likes": 480,
+    "isVegetarian": false,
+    "nutrition": {
+      "calories": 310,
+      "protein_g": 28,
+      "fat_g": 18,
+      "carbs_g": 12
+    }
+  },
+  {
+    "id": 78,
+    "name": "Gobi Manchurian",
+    "description": "Indo-Chinese crispy cauliflower in spicy sauce",
+    "image": "gobimanchurian.jpg",
+    "ingredients": [
+      "cauliflower",
+      "cornflour",
+      "soy sauce",
+      "chili sauce",
+      "ginger-garlic paste",
+      "spring onion",
+      "capsicum"
+    ],
+    "instructions": "Fry cauliflower florets, toss in spicy Manchurian sauce.",
+    "cookingTime": 35,
+    "difficulty": "medium",
+    "rating": 4.7,
+    "likes": 410,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 260,
+      "protein_g": 6,
+      "fat_g": 12,
+      "carbs_g": 34
+    }
+  },
+  {
+    "id": 79,
+    "name": "Mutton Rogan Josh",
+    "description": "Aromatic Kashmiri mutton curry with rich red gravy",
+    "image": "rogan.jpg",
+    "ingredients": [
+      "mutton",
+      "yogurt",
+      "onion",
+      "tomato",
+      "kashmiri chili",
+      "ginger-garlic paste",
+      "aromatic spices"
+    ],
+    "instructions": "Cook mutton in aromatic spices until tender and flavorful.",
+    "cookingTime": 75,
+    "difficulty": "hard",
+    "rating": 4.9,
+    "likes": 520,
+    "isVegetarian": false,
+    "nutrition": {
+      "calories": 480,
+      "protein_g": 34,
+      "fat_g": 32,
+      "carbs_g": 14
+    }
+  },
+  {
+    "id": 80,
+    "name": "Vegetable Pulao",
+    "description": "Fragrant rice cooked with mixed vegetables and spices",
+    "image": "vegpulao.jpg",
+    "ingredients": [
+      "basmati rice",
+      "mixed vegetables",
+      "onion",
+      "ghee",
+      "whole spices",
+      "mint",
+      "coriander"
+    ],
+    "instructions": "Sauté vegetables and rice with whole spices, cook until fluffy.",
+    "cookingTime": 30,
+    "difficulty": "easy",
+    "rating": 4.5,
+    "likes": 300,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 280,
+      "protein_g": 7,
+      "fat_g": 8,
+      "carbs_g": 48
+    }
+  },
+  {
+    "id": 81,
+    "name": "Fish Curry",
+    "description": "Coastal style fish curry in coconut-tamarind gravy",
+    "image": "fishcurry.jpg",
+    "ingredients": [
+      "fish",
+      "coconut",
+      "tamarind",
+      "onion",
+      "tomato",
+      "curry leaves",
+      "spices"
+    ],
+    "instructions": "Prepare coconut masala, cook fish gently in gravy.",
+    "cookingTime": 30,
+    "difficulty": "medium",
+    "rating": 4.6,
+    "likes": 340,
+    "isVegetarian": false,
+    "nutrition": {
+      "calories": 320,
+      "protein_g": 28,
+      "fat_g": 18,
+      "carbs_g": 12
+    }
+  },
+  {
+    "id": 82,
+    "name": "Kachori",
+    "description": "Deep-fried stuffed pastry with spiced lentil filling",
+    "image": "kachori.jpg",
+    "ingredients": [
+      "maida",
+      "moong dal",
+      "fennel seeds",
+      "ginger",
+      "green chili",
+      "spices",
+      "oil"
+    ],
+    "instructions": "Prepare spiced dal filling, stuff in dough, deep fry until puffed.",
+    "cookingTime": 40,
+    "difficulty": "medium",
+    "rating": 4.7,
+    "likes": 360,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 290,
+      "protein_g": 8,
+      "fat_g": 14,
+      "carbs_g": 36
+    }
+  },
+  {
+    "id": 83,
+    "name": "Prawn Fry",
+    "description": "Spicy pan-fried prawns with coastal spices",
+    "image": "prawnfry.jpg",
+    "ingredients": [
+      "prawns",
+      "onion",
+      "curry leaves",
+      "red chili powder",
+      "turmeric",
+      "coconut oil",
+      "lemon"
+    ],
+    "instructions": "Marinate prawns, fry with onions and spices until crispy.",
+    "cookingTime": 25,
+    "difficulty": "easy",
+    "rating": 4.7,
+    "likes": 390,
+    "isVegetarian": false,
+    "nutrition": {
+      "calories": 240,
+      "protein_g": 26,
+      "fat_g": 12,
+      "carbs_g": 8
+    }
+  },
+  {
+    "id": 84,
+    "name": "Papdi Chaat",
+    "description": "Crispy fried dough wafers with yogurt and chutneys",
+    "image": "papdichaat.jpg",
+    "ingredients": [
+      "papdi",
+      "chickpeas",
+      "potato",
+      "yogurt",
+      "tamarind chutney",
+      "sev",
+      "chaat masala"
+    ],
+    "instructions": "Layer papdi with toppings, drizzle chutneys and serve.",
+    "cookingTime": 20,
+    "difficulty": "easy",
+    "rating": 4.6,
+    "likes": 330,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 250,
+      "protein_g": 7,
+      "fat_g": 10,
+      "carbs_g": 34
+    }
+  },
+  {
+    "id": 85,
+    "name": "Mango Lassi",
+    "description": "Sweet yogurt drink blended with ripe mangoes",
+    "image": "mangolassi.jpg",
+    "ingredients": [
+      "mango",
+      "yogurt",
+      "sugar",
+      "cardamom",
+      "ice",
+      "milk"
+    ],
+    "instructions": "Blend mango with yogurt and sugar until smooth, serve chilled.",
+    "cookingTime": 10,
+    "difficulty": "easy",
+    "rating": 4.8,
+    "likes": 450,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 180,
+      "protein_g": 5,
+      "fat_g": 3,
+      "carbs_g": 36
+    }
+  },
+  {
+    "id": 86,
+    "name": "Methi Thepla",
+    "description": "Gujarati flatbread with fenugreek leaves",
+    "image": "thepla.jpg",
+    "ingredients": [
+      "wheat flour",
+      "fenugreek leaves",
+      "yogurt",
+      "turmeric",
+      "chili powder",
+      "oil"
+    ],
+    "instructions": "Knead dough with methi and spices, roll thin, cook on griddle.",
+    "cookingTime": 30,
+    "difficulty": "easy",
+    "rating": 4.5,
+    "likes": 280,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 200,
+      "protein_g": 6,
+      "fat_g": 7,
+      "carbs_g": 30
+    }
+  },
+  {
+    "id": 87,
+    "name": "Chicken 65",
+    "description": "Spicy deep-fried chicken appetizer from South India",
+    "image": "chicken65.jpg",
+    "ingredients": [
+      "chicken",
+      "yogurt",
+      "ginger-garlic paste",
+      "red chili powder",
+      "curry leaves",
+      "cornflour",
+      "lemon"
+    ],
+    "instructions": "Marinate chicken, coat with flour, deep fry until crispy.",
+    "cookingTime": 35,
+    "difficulty": "medium",
+    "rating": 4.8,
+    "likes": 520,
+    "isVegetarian": false,
+    "nutrition": {
+      "calories": 340,
+      "protein_g": 32,
+      "fat_g": 20,
+      "carbs_g": 10
+    }
+  },
+  {
+    "id": 88,
+    "name": "Undhiyu",
+    "description": "Gujarati mixed vegetable dish with surti papdi and methi muthiya",
+    "image": "undhiyu.jpg",
+    "ingredients": [
+      "surti papdi",
+      "potato",
+      "sweet potato",
+      "banana",
+      "methi muthiya",
+      "coconut",
+      "spices"
+    ],
+    "instructions": "Layer vegetables and muthiya, slow cook with coconut masala.",
+    "cookingTime": 60,
+    "difficulty": "hard",
+    "rating": 4.6,
+    "likes": 290,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 310,
+      "protein_g": 8,
+      "fat_g": 12,
+      "carbs_g": 46
+    }
+  },
+  {
+    "id": 89,
+    "name": "Kanda Poha",
+    "description": "Maharashtrian flattened rice with onions and peanuts",
+    "image": "kandapoha.jpg",
+    "ingredients": [
+      "poha",
+      "onion",
+      "potato",
+      "peanuts",
+      "curry leaves",
+      "turmeric",
+      "lemon"
+    ],
+    "instructions": "Rinse poha, sauté with onions and spices, garnish with lemon.",
+    "cookingTime": 20,
+    "difficulty": "easy",
+    "rating": 4.5,
+    "likes": 310,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 210,
+      "protein_g": 5,
+      "fat_g": 7,
+      "carbs_g": 34
+    }
+  },
+  {
+    "id": 90,
+    "name": "Paratha",
+    "description": "Layered whole wheat flatbread cooked with ghee",
+    "image": "paratha.jpg",
+    "ingredients": [
+      "wheat flour",
+      "ghee",
+      "salt",
+      "water"
+    ],
+    "instructions": "Make dough, roll with layers of ghee, cook on griddle.",
+    "cookingTime": 25,
+    "difficulty": "easy",
+    "rating": 4.6,
+    "likes": 350,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 240,
+      "protein_g": 6,
+      "fat_g": 10,
+      "carbs_g": 34
+    }
+  },
+  {
+    "id": 91,
+    "name": "Egg Curry",
+    "description": "Hard-boiled eggs in spicy onion-tomato gravy",
+    "image": "eggcurry.jpg",
+    "ingredients": [
+      "eggs",
+      "onion",
+      "tomato",
+      "ginger-garlic paste",
+      "coconut milk",
+      "curry leaves",
+      "spices"
+    ],
+    "instructions": "Boil eggs, prepare gravy, simmer eggs in curry.",
+    "cookingTime": 30,
+    "difficulty": "easy",
+    "rating": 4.5,
+    "likes": 320,
+    "isVegetarian": false,
+    "nutrition": {
+      "calories": 280,
+      "protein_g": 16,
+      "fat_g": 18,
+      "carbs_g": 14
+    }
+  },
+  {
+    "id": 92,
+    "name": "Matar Paneer",
+    "description": "Cottage cheese and green peas in tomato gravy",
+    "image": "matarpaneer.jpg",
+    "ingredients": [
+      "paneer",
+      "green peas",
+      "onion",
+      "tomato",
+      "cream",
+      "garam masala",
+      "kasuri methi"
+    ],
+    "instructions": "Cook peas and paneer in rich tomato-onion gravy.",
+    "cookingTime": 30,
+    "difficulty": "easy",
+    "rating": 4.6,
+    "likes": 370,
+    "isVegetarian": true,
+    "nutrition": {
+      "calories": 300,
+      "protein_g": 14,
+      "fat_g": 20,
+      "carbs_g": 18
+    }
+  }
+]
+
+

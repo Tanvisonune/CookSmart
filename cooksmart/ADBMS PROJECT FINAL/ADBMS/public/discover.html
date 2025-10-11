@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CookSmart - Discover</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <style>
+    /* Custom background image for Discover page */
+    body.bg-discover {
+      background-image: linear-gradient(rgba(255,250,240,0.85), rgba(243,248,255,0.85)), url('https://static.vecteezy.com/system/resources/previews/008/660/558/non_2x/organic-food-background-hand-drawn-concept-free-vector.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+    .discover-header {
+      text-align: center;
+      margin-top: 36px;
+      margin-bottom: 18px;
+      color: #333;
+      background:  var(--card-bg, #f8fafc);
+      padding: 24px 12px;
+      border-radius: 16px;
+      box-shadow: 0 8px 32px rgba(15,23,42,0.10);
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .discover-header h1 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: #764ba2;
+    }
+    .discover-header p {
+      font-size: 1.08rem;
+      color: #667eea;
+      margin-bottom: 0;
+    }
+    .main-content {
+      margin-top: 0;
+    }
+    .search-panel {
+      margin-bottom: 24px;
+    }
+    .recipes-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .empty-state {
+      text-align: center;
+      padding: 32px 12px;
+      color: #667eea;
+      background: rgba(240, 235, 235, 0.85);
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(102,126,234,0.08);
+    }
+    .empty-state-icon {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    
+    /* Enhanced filter buttons */
+    .quick-filters {
+      display: flex;
+      gap: 8px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .filter-btn {
+      padding: 10px 16px;
+      border-radius: 20px;
+      border: 2px solid #e6edf3;
+      background: white;
+      color: #2d3748;
+      cursor: pointer;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .filter-btn:hover {
+      border-color: #667eea;
+      transform: translateY(-2px);
+    }
+    .filter-btn.active {
+      background: linear-gradient(45deg, #667eea, #764ba2);
+      color: white;
+      border-color: transparent;
+      box-shadow: 0 4px 12px rgba(102,126,234,0.3);
+    }
+    
+    /* Auto-search notification */
+    .auto-search-notice {
+      text-align: center;
+      color: #667eea;
+      font-size: 0.9rem;
+      margin-top: 8px;
+      font-style: italic;
+    }
+    
+    /* Active filters display */
+    .active-filters-info {
+      text-align: center;
+      margin: 12px 0;
+      min-height: 24px;
+    }
+    
+    /* Filter instructions */
+    .filter-instructions {
+      text-align: center;
+      color: #667eea;
+      font-size: 0.85rem;
+      margin-top: 8px;
+      font-style: italic;
+    }
+    
+    @media (max-width:900px){
+      .discover-header { padding: 16px 6px; font-size: 1.1rem; }
+      .quick-filters {
+        gap: 6px;
+      }
+      .filter-btn {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body class="bg-discover">
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="navbar-brand" target="_blank" rel="noopener noreferrer">🍳 CookSmart</a>
+      <ul class="navbar-menu">
+        <li><a href="index.html" target="_blank" rel="noopener noreferrer">Home</a></li>
+        <li><a href="discover.html" class="active" target="_blank" rel="noopener noreferrer">Discover</a></li>
+        <li><a href="trending.html" target="_blank" rel="noopener noreferrer">Trending</a></li>
+        <li><a href="about.html" target="_blank" rel="noopener noreferrer">About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Discover Header Section -->
+  <div class="discover-header">
+    <h1>Discover Recipes Tailored For You</h1>
+    <p>Enter your ingredients and recipes will appear automatically. Combine multiple filters for precise results!</p>
+  </div>
+
+  <div class="container">
+    <section class="main-content" id="discover">
+      <div class="search-panel">
+        <div class="ingredient-input-section">
+          <h3>🥘 What's in your kitchen?</h3>
+          <div class="input-group">
+            <input type="text" id="ingredientInput" class="ingredient-input" placeholder="Enter an ingredient (e.g., chicken, tomatoes...)" onkeypress="handleIngredientKeyPress(event)">
+            <button class="add-ingredient-btn" onclick="addIngredient()">Add</button>
+          </div>
+          <div class="auto-search-notice">
+            💡 Recipes will appear automatically as you add ingredients
+          </div>
+          <div id="ingredientsList" class="ingredients-list"></div>
+
+          <div class="active-filters-info" id="activeFilters">
+            <span style="color:#667eea; font-size:0.9rem;">Showing all recipes</span>
+          </div>
+
+          <div class="quick-filters">
+            <button class="filter-btn active" data-filter="all">
+              <span>🍽️</span> All Recipes
+            </button>
+            <button class="filter-btn" data-filter="vegetarian">
+              <span>🥗</span> Vegetarian
+            </button>
+            <button class="filter-btn" data-filter="nonveg">
+              <span>🍗</span> Non-Veg
+            </button>
+            <button class="filter-btn" data-filter="quick">
+              <span>⚡</span> Quick (&lt; 30min)
+            </button>
+            <button class="filter-btn" data-filter="easy">
+              <span>😊</span> Easy
+            </button>
+            <button class="filter-btn" data-filter="high_rating">
+              <span>⭐</span> Top Rated
+            </button>
+          </div>
+          
+          <div class="filter-instructions">
+            💡 Click multiple filters to combine them (e.g., Vegetarian + Easy)
+          </div>
+        </div>
+      </div>
+
+      <div class="recipes-section">
+        <div class="recipes-header">
+          <h3>🍽️ Recipe Results</h3>
+          <span id="recipeCount">0 recipes found</span>
+        </div>
+        <div id="recipesContainer" class="recipe-grid">
+          <div class="empty-state">
+            <div class="empty-state-icon">🔍</div>
+            <h4>Ready to cook something amazing?</h4>
+            <p>Add ingredients from your kitchen to discover personalized recipes!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 CookSmart. Made with ❤️</p>
+  </footer>
+</body>
+</html>
